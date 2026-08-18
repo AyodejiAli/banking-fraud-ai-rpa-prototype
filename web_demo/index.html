@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FraudGuard Automation Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shield">✓</div>
+    <div>
+      <strong>FraudGuard Simulation</strong>
+      <span>AI fraud detection + RPA case automation</span>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Base automation simulation</p>
+        <h1>See how a transaction moves from AI analysis to an RPA action.</h1>
+        <p>
+          The examples below are genuine rows taken from the supplied
+          <code>data/creditcard.csv</code> and scored by the notebook model.
+        </p>
+      </div>
+
+      <div class="controls">
+        <label for="transactionSelect">Dataset transaction</label>
+        <select id="transactionSelect"></select>
+        <button id="runButton" type="button">
+          <span>▶</span> Run automation
+        </button>
+        <button id="resetButton" class="secondary" type="button">Reset</button>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Transaction summary">
+      <article>
+        <span>Transaction</span>
+        <strong id="amountValue">€0.00</strong>
+        <small id="transactionId">—</small>
+      </article>
+      <article>
+        <span>Actual dataset class</span>
+        <strong id="actualClass">—</strong>
+        <small>Class 0 = legitimate · Class 1 = fraud</small>
+      </article>
+      <article>
+        <span>AI risk score</span>
+        <strong id="riskScore" aria-live="polite">0%</strong>
+        <small>Pre-calculated model probability</small>
+      </article>
+      <article>
+        <span>RPA case status</span>
+        <strong id="caseStatus" aria-live="polite">Waiting</strong>
+        <small id="caseReference">—</small>
+      </article>
+    </section>
+
+    <section class="pipeline" aria-label="Automation process">
+      <article class="stage blue" id="stageAi">
+        <b>01</b>
+        <span class="stage-status">Waiting</span>
+        <h2>AI analysis</h2>
+        <p>The model reads Time, Amount and the anonymised V1–V28 features.</p>
+        <div class="stage-items">
+          <span>Transaction values</span>
+          <span>Behavioural patterns</span>
+          <span>Anomaly indicators</span>
+          <span>Fraud probability</span>
+        </div>
+      </article>
+
+      <div class="arrow">→</div>
+
+      <article class="stage violet" id="stageDecision">
+        <b>02</b>
+        <span class="stage-status">Waiting</span>
+        <h2>Risk decision</h2>
+        <p>The model score is translated into a rule-based category.</p>
+        <div class="rules">
+          <span>Score ≥ 70% <em>High risk</em></span>
+          <span>Score 30–69% <em>Medium risk</em></span>
+          <span>Score &lt; 30% <em>Low risk</em></span>
+        </div>
+        <div id="decisionResult" class="decision-result" aria-live="polite">No result yet</div>
+      </article>
+
+      <div class="arrow violet-arrow">→</div>
+
+      <article class="stage coral" id="stageRpa">
+        <b>03</b>
+        <span class="stage-status">Waiting</span>
+        <h2>RPA action</h2>
+        <p>The bot performs structured administrative actions.</p>
+        <div class="stage-items">
+          <span>Check case</span>
+          <span>Capture details</span>
+          <span>Prepare notification</span>
+          <span>Write audit record</span>
+        </div>
+        <div id="rpaResult" class="rpa-result" aria-live="polite">Waiting for AI result</div>
+      </article>
+    </section>
+
+    <section class="lower-grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Source transaction</p>
+            <h2>Values from the dataset</h2>
+          </div>
+          <span id="sourceRow">Row —</span>
+        </div>
+        <div class="transaction-basics">
+          <div><span>Time</span><strong id="timeValue">—</strong></div>
+          <div><span>Amount</span><strong id="amountDetail">—</strong></div>
+          <div><span>Class</span><strong id="classDetail">—</strong></div>
+        </div>
+        <details>
+          <summary>View V1–V28 values</summary>
+          <div id="featureGrid" class="feature-grid"></div>
+        </details>
+      </article>
+
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Evidence</p>
+            <h2>Automation audit log</h2>
+          </div>
+          <span id="logCount">0 records</span>
+        </div>
+        <div class="log-table">
+          <div class="log-header">
+            <span>Stage</span><span>Action</span><span>Result</span>
+          </div>
+          <div id="auditLog" class="empty-log">
+            Run the automation to generate the log.
+          </div>
+        </div>
+        <div class="human-note">
+          <strong>Human oversight retained</strong>
+          <p>The AI recommends a risk level and the RPA bot manages the case. A fraud analyst makes the final decision.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="transactions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+notification_id,case_id,customer_id,customer_email,message,status,created_at
+NT-00001,FC-00001,CUST-1000,customer1@example.test,Transaction TX-0048905 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00002,FC-00002,CUST-1001,customer2@example.test,Transaction TX-0007033 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00003,FC-00003,CUST-1002,customer3@example.test,Transaction TX-0032903 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00004,FC-00004,CUST-1003,customer4@example.test,Transaction TX-0043515 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00005,FC-00005,CUST-1004,customer5@example.test,Transaction TX-0010714 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00006,FC-00006,CUST-1005,customer6@example.test,Transaction TX-0026063 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00007,FC-00007,CUST-1006,customer7@example.test,Transaction TX-0047096 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00008,FC-00008,CUST-1007,customer8@example.test,Transaction TX-0015642 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00009,FC-00009,CUST-1008,customer9@example.test,Transaction TX-0041239 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00010,FC-00010,CUST-1009,customer10@example.test,Transaction TX-0047463 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00011,FC-00011,CUST-1010,customer11@example.test,Transaction TX-0018774 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00012,FC-00012,CUST-1011,customer12@example.test,Transaction TX-0012827 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:15+00:00
+NT-00013,FC-00013,CUST-1012,customer13@example.test,Transaction TX-0039089 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00014,FC-00014,CUST-1013,customer14@example.test,Transaction TX-0019175 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00015,FC-00015,CUST-1014,customer15@example.test,Transaction TX-0038758 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00016,FC-00016,CUST-1015,customer16@example.test,Transaction TX-0038738 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00017,FC-00017,CUST-1016,customer17@example.test,Transaction TX-0001417 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00018,FC-00018,CUST-1017,customer18@example.test,Transaction TX-0019774 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00019,FC-00019,CUST-1018,customer19@example.test,Transaction TX-0005741 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00020,FC-00020,CUST-1019,customer20@example.test,Transaction TX-0033884 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00021,FC-00021,CUST-1020,customer21@example.test,Transaction TX-0016040 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00022,FC-00022,CUST-1021,customer22@example.test,Transaction TX-0003722 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00023,FC-00023,CUST-1022,customer23@example.test,Transaction TX-0014438 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
+NT-00024,FC-00024,CUST-1023,customer24@example.test,Transaction TX-0020949 has been temporarily held for a security review.,PREPARED,2026-08-18T06:46:16+00:00
